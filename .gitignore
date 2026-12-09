@@ -50,3 +50,5 @@ __pycache__/
 
 # API keys (never commit)
 .env
+
+.dev/
